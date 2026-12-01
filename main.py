@@ -210,6 +210,7 @@ async def surveillance_tiktok():
 
             nouvelles.append(video)
             
+        print("DIAGNOSTIC BOT VENOM")   
         print("Mémoire actuelle :", derniere_video)
         print("Vidéos récupérées :", [v.get("id") for v in videos[:5]])
         if not nouvelles:

@@ -209,7 +209,9 @@ async def surveillance_tiktok():
                 break
 
             nouvelles.append(video)
-
+            
+        print("Mémoire actuelle :", derniere_video)
+        print("Vidéos récupérées :", [v.get("id") for v in videos[:5]])
         if not nouvelles:
             print("Aucune nouvelle vidéo.")
             return
